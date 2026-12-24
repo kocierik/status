@@ -21,6 +21,8 @@ sites:
     url: https://streaming.man.ovh
   - name: game.man.ovh
     url: https://game.man.ovh
+  - name: upptime-test
+    url: https://erik.man.ovh/upptime-test # TEMPORARY: a 404 to test the alert path
 
 # Repository secrets the workflows may read (GH_PAT needs no entry)
 secrets:
