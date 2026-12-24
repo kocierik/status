@@ -1,31 +1,38 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Uptime checks from outside the homelab, every 5 minutes on GitHub Actions (homelab M4, decision 2).
+# The only alerts that still work when the server is down. Alerts go to Telegram; an issue is opened per outage.
+owner: kocierik
+repo: status
+user-agent: kocierik
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: erik.man.ovh
+    url: https://erik.man.ovh
+  - name: man.ovh
+    url: https://man.ovh # redirects to erik.man.ovh
+  - name: coco.man.ovh
+    url: https://coco.man.ovh
+    expectedStatusCodes: [401] # behind a password
+  - name: finance.man.ovh
+    url: https://finance.man.ovh
+    expectedStatusCodes: [401] # behind a password
+  - name: shorts.man.ovh
+    url: https://shorts.man.ovh
+  - name: streaming.man.ovh
+    url: https://streaming.man.ovh
+  - name: game.man.ovh
+    url: https://game.man.ovh
+
+# Repository secrets the workflows may read (GH_PAT needs no entry)
+secrets:
+  - NOTIFICATION_TELEGRAM
+  - NOTIFICATION_TELEGRAM_BOT_KEY
+  - NOTIFICATION_TELEGRAM_CHAT_ID
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /status
+  name: man.ovh status
   navbar:
     - title: Status
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
