@@ -131,18 +131,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/erik.man.ovh.ico",
     "slug": "upptime-test",
     "status": "up",
-    "uptime": "13.43%",
-    "uptimeDay": "13.43%",
-    "uptimeWeek": "13.43%",
-    "uptimeMonth": "13.43%",
-    "uptimeYear": "13.43%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 419,
     "timeDay": 419,
     "timeWeek": 419,
     "timeMonth": 419,
     "timeYear": 419,
-    "dailyMinutesDown": {
-      "2026-12-24": 2
-    }
+    "dailyMinutesDown": {}
   }
 ]
