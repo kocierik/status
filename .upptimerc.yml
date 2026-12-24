@@ -22,7 +22,7 @@ sites:
   - name: game.man.ovh
     url: https://game.man.ovh
   - name: upptime-test
-    url: https://erik.man.ovh/upptime-test # TEMPORARY: a 404 to test the alert path
+    url: https://erik.man.ovh/ # TEMPORARY: back up, to test the recovery message
 
 # Repository secrets the workflows may read (GH_PAT needs no entry)
 secrets:
