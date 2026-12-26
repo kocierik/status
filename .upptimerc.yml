@@ -14,7 +14,8 @@ sites:
     expectedStatusCodes: [401] # behind a password
   - name: finance.man.ovh
     url: https://finance.man.ovh
-    expectedStatusCodes: [401] # behind a password
+    maxRedirects: 0
+    expectedStatusCodes: [302] # behind Cloudflare Access: anything else means the login is gone
   - name: shorts.man.ovh
     url: https://shorts.man.ovh
   - name: streaming.man.ovh
