@@ -60,7 +60,7 @@
     "slug": "finance-man-ovh",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -69,7 +69,9 @@
     "timeWeek": 632,
     "timeMonth": 632,
     "timeYear": 632,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-26": 0
+    }
   },
   {
     "name": "shorts.man.ovh",
